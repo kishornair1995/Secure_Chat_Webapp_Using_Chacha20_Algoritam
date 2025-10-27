@@ -30,7 +30,7 @@ A **real‑time secure chat** that uses **ECDH (P‑256) for key exchange** and 
 
 ```bash
 # clone
-git clone https://github.com/yourusername/Secure_Chat_Webapp_Using_Chacha20_Algoritam.git
+git clone https://github.com/kishornair1995/Secure_Chat_Webapp_Using_Chacha20_Algoritam.git
 cd Secure_Chat_Webapp_Using_Chacha20_Algoritam
 
 # install
@@ -101,13 +101,6 @@ Tips:
 - [ ] Rotate keys per session / per recipient
 - [ ] Use HTTPS in production (TLS termination at host)
 
----
-
-## 📄 License
-
-Add your preferred license (e.g., MIT) here.
-
----
 
 ## 👤 Author
 
